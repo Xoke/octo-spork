@@ -1,0 +1,4 @@
+# Obsidian device-specific UI state (churns per machine, not vault content)
+.obsidian/workspace
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
