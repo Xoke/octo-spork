@@ -33,4 +33,7 @@
 * [https://texttospeech.online/](https://texttospeech.online/) and [https://elevenlabs.io/](https://elevenlabs.io/) (look sometimes I want to not use my voice)
 * [https://kick.com/](https://kick.com/) like twitch
 * [https://n8n.io/](https://n8n.io/) AI workflows
+* [https://onlylans.justhacking.com/](https://onlylans.justhacking.com/)
+* [https://lmms.io/](https://lmms.io/) - free music production software
+* [https://goose-docs.ai/](https://goose-docs.ai/) - AI agent framework
 *
