@@ -27,3 +27,12 @@
 * [https://www.criminalip.io/](https://www.criminalip.io/)
 * [https://github.com/shadowbq/Cheat-Sheets](https://github.com/shadowbq/Cheat-Sheets)
 *
+
+## From Griply
+
+* [https://github.com/cisagov/LME](https://github.com/cisagov/LME)
+* [Velociraptor downloads](https://docs.velociraptor.app/downloads/)
+* [https://phishyurl.com/](https://phishyurl.com/)
+* [https://github.com/secure-cake/misc-scripts](https://github.com/secure-cake/misc-scripts)
+* [https://securecake.com/](https://securecake.com/)
+* [little-rat: Chrome extension that monitors other extensions' network calls](https://github.com/dnakov/little-rat)

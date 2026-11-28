@@ -29,3 +29,7 @@ git push --all
 - push --all pushes the changes to github
 
 Or use git-desktop because GUI...
+
+## From Griply
+
+* [https://blog.gitbutler.com/git-tips-and-tricks/](https://blog.gitbutler.com/git-tips-and-tricks/)

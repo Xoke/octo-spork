@@ -35,5 +35,8 @@ I've also been testing out Prism
 
 * Install sodium and iris shader mods, and then whichever shader which is a lot easier than optifine!
 
+## From Griply
 
-
+* [https://www.blockpalettes.com/](https://www.blockpalettes.com/)
+* [https://blockcolors.app/](https://blockcolors.app/)
+* [https://www.minecraftmaps.com/tools/enchantments](https://www.minecraftmaps.com/tools/enchantments)

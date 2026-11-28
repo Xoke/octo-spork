@@ -11,3 +11,9 @@ From [https://www.youtube.com/watch?v=Vbq\_dqEykwc](https://www.youtube.com/watc
 
 * [https://github.com/bluecapesecurity/PWF/blob/main/Resources/PracticalWindowsForensics-cheat-sheet.pdf](https://github.com/bluecapesecurity/PWF/blob/main/Resources/PracticalWindowsForensics-cheat-sheet.pdf)
 * [https://www.crowdstrike.com/en-us/blog/crowdstrike-releases-digital-forensics-and-incident-response-tracker/](https://www.crowdstrike.com/en-us/blog/crowdstrike-releases-digital-forensics-and-incident-response-tracker/)
+
+## From Griply
+
+* [https://imhex.werwolv.net/](https://imhex.werwolv.net/) - hex editor
+* [https://www.hirensbootcd.org/](https://www.hirensbootcd.org/)
+* [https://www.ultimatebootcd.com/](https://www.ultimatebootcd.com/)

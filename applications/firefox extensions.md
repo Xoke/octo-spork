@@ -31,3 +31,7 @@ description: 'Last Updated: 2024-01-18'
 * uBlock Origin - Adblocker
 * User-Agent Switcher and Manager - change your user agent
 
+## From Griply
+
+* [https://github.com/mig4ng/ublock-origin-filters](https://github.com/mig4ng/ublock-origin-filters)
+* [firefox address bar tips (tilde.institute)](https://wiki.tilde.institute/w/firefox-address-bar-tips)
